@@ -35,13 +35,6 @@
     "icon": "📟"
   },
   {
-    "id": "ds",
-    "file": "ds.json",
-    "name": "数据结构",
-    "desc": "链表/树/图/排序",
-    "icon": "🌳"
-  },
-  {
     "id": "se",
     "file": "se.json",
     "name": "软件工程",
